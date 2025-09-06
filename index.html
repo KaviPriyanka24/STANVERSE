@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eva - AI Conversational Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>🤖 Eva - AI Companion</h2>
+            <div class="status-indicator"></div>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                Hi there! I'm Eva, your AI companion. I'm here to have natural, engaging conversations with you. 😊
+                <div class="timestamp">Just now</div>
+            </div>
+        </div>
+        <div class="suggestions" id="suggestions">
+            <button class="suggestion-chip" data-msg="Hello! Tell me about yourself.">Introduce yourself</button>
+            <button class="suggestion-chip" data-msg="What can you help me with?">Your capabilities</button>
+            <button class="suggestion-chip" data-msg="How does this work?">How it works</button>
+        </div>
+        <div class="chat-input-container">
+            <textarea class="chat-input" id="userInput" placeholder="Type your message here..." rows="1"></textarea>
+            <button class="send-button" id="sendButton">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
